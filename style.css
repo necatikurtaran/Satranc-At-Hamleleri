@@ -1,0 +1,91 @@
+/* Sayfanın genel görünümü*/
+body{
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    text-align: center;
+}
+
+/* Başlığın altına 10px boşluk koyar*/
+h1{
+    margin-bottom: 10px;
+}
+
+
+/* input buton grubunun altına 15px boşluk bırakır.*/
+.controls{
+    margin-bottom:15px;
+}
+
+/* Koordinat giriş kutusu*/
+input{
+    padding:6px ;
+    font-size: 16px;
+    width:80px; 
+    text-transform:uppercase;
+}
+
+/* Buton stili*/
+button{
+    padding:6px 12px;
+    font-size:16px;
+    cursor: pointer;
+}
+
+/* Santranç tahtasının ana düzeni*/
+.chess-wrapper{
+    display:grid;
+    grid-template-columns: repeat(8,60px)30px;
+    grid-template-rows:30px repeat(8,60px);
+    width: fit-content;
+    margin: 0 auto;
+}
+
+
+.file{
+    display:flex;
+    align-items: center;
+    justify-content:center;
+    font-weight:bold;
+    height: 30px;
+}
+
+.rank{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+    width:30px;
+}
+
+.square{
+    width:60px;
+    height:60px;
+    border:1px solid #333;
+}
+
+.light {
+  background: #f0d9b5;
+}
+
+.dark {
+  background: #b58863;
+}
+
+.knight {
+  outline: 4px solid green;
+}
+
+
+.move {
+  background: radial-gradient(circle, rgb(21, 21, 21) 30%, transparent 31%);
+}
+
+
+#result {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+
+
+

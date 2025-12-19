@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satranç-At Hamleleri</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="page">
+    <h1>Satranç-At Hamleleri</h1>
+
+    <div class="controls">
+      <input id="coordInput" placeholder="D3" maxlength="2" />
+      <button type="button" onclick="calculate()">Hesapla</button>
+    </div>
+
+    <div class="chess-wrapper">
+      <!-- Üst Harfler -->
+      <div class="file">A</div><div class="file">B</div><div class="file">C</div><div class="file">D</div>
+      <div class="file">E</div><div class="file">F</div><div class="file">G</div><div class="file">H</div>
+      <div></div>
+
+      <script>
+        for (let r = 8; r >= 1; r--) {
+          for (let c = 0; c < 8; c++) {
+            const color = (r + c) % 2 == 0 ? "light" : "dark";
+            const file = String.fromCharCode(65 + c);
+            document.write(
+              `<div class="square ${color}" data-coord="${file}${r}"></div>`
+            );
+          }
+          document.write(`<div class="rank">${r}</div>`);
+        }
+      </script>
+    </div>
+
+    <p id="result"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
